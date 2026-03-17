@@ -34,6 +34,6 @@ The objective of the project was to simulate, design, and document a complete pr
 - Reboilers
 
 ## Author
-Sheikh Sadiq Hussain  
+Sadiq  
 Chemical Engineering Student  
 IGIT Sarang
